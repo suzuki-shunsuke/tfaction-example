@@ -81,28 +81,28 @@
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/open-policy-agent/opa/v1.22.4/opa_darwin_amd64",
-      "checksum": "B49637AD3606644CA7052611DAF9672AA436428F5DC0E22C7CC28BA8C64C8CD7",
+      "id": "github_release/github.com/open-policy-agent/opa/v1.23.0/opa_darwin_amd64",
+      "checksum": "D62067007A9473AA9D7EFC5936E901D7EF49AFFFDBCDADF23F5DAA95045F9903",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/open-policy-agent/opa/v1.22.4/opa_darwin_arm64_static",
-      "checksum": "E6DFA065844E3A1553D665CCC4A2C0A25D1CA3925F6ED8FBAF0FA1EC2060D2A5",
+      "id": "github_release/github.com/open-policy-agent/opa/v1.23.0/opa_darwin_arm64_static",
+      "checksum": "D20ED65D9AEFFFA419EB59A270F95F00104D98177649C292EB2761EAA1E03651",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/open-policy-agent/opa/v1.22.4/opa_linux_amd64_static",
-      "checksum": "35E3B352E715E80624EAD6C89930D8585F6F7D94CDC409EB2A9FE36620DCCCBA",
+      "id": "github_release/github.com/open-policy-agent/opa/v1.23.0/opa_linux_amd64_static",
+      "checksum": "5A3FE2AEE94C370A5CDF59ACCA2101E2A48AE17D2CF911D45F0AF6CDD3FE4E6A",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/open-policy-agent/opa/v1.22.4/opa_linux_arm64_static",
-      "checksum": "9E9AFEE01319A5044790E59B1A2ECE39A943F9B6059B97BD86C7AAB88830D833",
+      "id": "github_release/github.com/open-policy-agent/opa/v1.23.0/opa_linux_arm64_static",
+      "checksum": "488A597D39A09EB2909663F75D6AB918BCF38CD31A67C4475EB73313938FBD6B",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/open-policy-agent/opa/v1.22.4/opa_windows_amd64.exe",
-      "checksum": "4CD179B95041AA50C44241324DA3BECF35D0B28DCA92BF10A07F32D002724D5E",
+      "id": "github_release/github.com/open-policy-agent/opa/v1.23.0/opa_windows_amd64.exe",
+      "checksum": "CEAC79FC9F9EE73A27429E8F291F8841D6638768DB2E93BE2BAB277F5FDFAF1C",
       "algorithm": "sha256"
     },
     {
