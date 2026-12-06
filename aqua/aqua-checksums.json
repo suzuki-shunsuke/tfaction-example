@@ -26,28 +26,28 @@
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/koalaman/shellcheck/v0.11.0/shellcheck-v0.11.0.darwin.aarch64.tar.xz",
-      "checksum": "56AFFDD8DE5527894DCA6DC3D7E0A99A873B0F004D7AABC30AE407D3F48B0A79",
+      "id": "github_release/github.com/koalaman/shellcheck/v0.12.0/shellcheck-v0.12.0.darwin.aarch64.tar.xz",
+      "checksum": "4EA9CE683EB2A3350FB87940161B0C2C15E5D98DFF3F410860401C9C9664C11A",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/koalaman/shellcheck/v0.11.0/shellcheck-v0.11.0.darwin.x86_64.tar.xz",
-      "checksum": "3C89DB4EDCAB7CF1C27BFF178882E0F6F27F7AFDF54E859FA041FCA10FEBE4C6",
+      "id": "github_release/github.com/koalaman/shellcheck/v0.12.0/shellcheck-v0.12.0.darwin.x86_64.tar.xz",
+      "checksum": "31B90F7479FF233E612E5A30B8120BD16194BC7453E9DFDBEC40328AD791850A",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/koalaman/shellcheck/v0.11.0/shellcheck-v0.11.0.linux.aarch64.tar.xz",
-      "checksum": "12B331C1D2DB6B9EB13CFCA64306B1B157A86EB69DB83023E261EAA7E7C14588",
+      "id": "github_release/github.com/koalaman/shellcheck/v0.12.0/shellcheck-v0.12.0.linux.aarch64.tar.xz",
+      "checksum": "CE1D8583A588C1065AFC6808EE2D80746D463228323281E625300B3C5DF35491",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/koalaman/shellcheck/v0.11.0/shellcheck-v0.11.0.linux.x86_64.tar.xz",
-      "checksum": "8C3BE12B05D5C177A04C29E3C78CE89AC86F1595681CAB149B65B97C4E227198",
+      "id": "github_release/github.com/koalaman/shellcheck/v0.12.0/shellcheck-v0.12.0.linux.x86_64.tar.xz",
+      "checksum": "28827970D4166F58329182A0593F506EA54B40E34F18414FF43392BAFF9DC754",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/koalaman/shellcheck/v0.11.0/shellcheck-v0.11.0.zip",
-      "checksum": "8A4E35AB0B331C85D73567B12F2A444DF187F483E5079CEFFA6BDA1FAA2E740E",
+      "id": "github_release/github.com/koalaman/shellcheck/v0.12.0/shellcheck-v0.12.0.zip",
+      "checksum": "42C9B96F4FE8A066C2895AF28EB6DDFC95CC90EC17D0B7DDB8CED40237418507",
       "algorithm": "sha256"
     },
     {
