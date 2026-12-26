@@ -11,7 +11,6 @@ workflows:
         - 'actions/create-github-app-token@v3.5.0'
         - 'aquaproj/aqua-installer@v4.2.1'
         - 'suzuki-shunsuke/tfaction@v2.4.0'
-    '.github/workflows/check_commit_signing.yaml': []
     '.github/workflows/generate_config_out.yaml':
         - 'actions/checkout@v7.0.1'
         - 'actions/create-github-app-token@v3.5.0'
