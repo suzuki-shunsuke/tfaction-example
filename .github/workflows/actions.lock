@@ -10,43 +10,43 @@ workflows:
         - 'actions/checkout@v7.0.1'
         - 'actions/create-github-app-token@v3.5.0'
         - 'aquaproj/aqua-installer@v4.2.1'
-        - 'suzuki-shunsuke/tfaction@v2.4.0'
+        - 'suzuki-shunsuke/tfaction@v2.5.0'
     '.github/workflows/generate_config_out.yaml':
         - 'actions/checkout@v7.0.1'
         - 'actions/create-github-app-token@v3.5.0'
         - 'aquaproj/aqua-installer@v4.2.1'
-        - 'suzuki-shunsuke/tfaction@v2.4.0'
+        - 'suzuki-shunsuke/tfaction@v2.5.0'
     '.github/workflows/release_module.yaml':
         - 'actions/checkout@v7.0.1'
         - 'aquaproj/aqua-installer@v4.2.1'
-        - 'suzuki-shunsuke/tfaction@v2.4.0'
+        - 'suzuki-shunsuke/tfaction@v2.5.0'
     '.github/workflows/scaffold_tfmigrate.yaml':
         - 'actions/checkout@v7.0.1'
         - 'actions/create-github-app-token@v3.5.0'
         - 'aquaproj/aqua-installer@v4.2.1'
-        - 'suzuki-shunsuke/tfaction@v2.4.0'
+        - 'suzuki-shunsuke/tfaction@v2.5.0'
     '.github/workflows/scaffold_working_directory.yaml':
         - 'actions/checkout@v7.0.1'
         - 'actions/create-github-app-token@v3.5.0'
         - 'aquaproj/aqua-installer@v4.2.1'
-        - 'suzuki-shunsuke/tfaction@v2.4.0'
+        - 'suzuki-shunsuke/tfaction@v2.5.0'
     '.github/workflows/schedule_create_drift_issues.yaml':
         - 'actions/checkout@v7.0.1'
         - 'aquaproj/aqua-installer@v4.2.1'
-        - 'suzuki-shunsuke/tfaction@v2.4.0'
+        - 'suzuki-shunsuke/tfaction@v2.5.0'
     '.github/workflows/schedule_detect_drifts.yaml':
         - 'actions/checkout@v7.0.1'
         - 'aquaproj/aqua-installer@v4.2.1'
-        - 'suzuki-shunsuke/tfaction@v2.4.0'
+        - 'suzuki-shunsuke/tfaction@v2.5.0'
     '.github/workflows/sync_drift_issue_description.yaml':
-        - 'suzuki-shunsuke/tfaction@v2.4.0'
+        - 'suzuki-shunsuke/tfaction@v2.5.0'
     '.github/workflows/test.yaml': []
     '.github/workflows/workflow_call_conftest_verify.yaml':
         - 'actions/checkout@v7.0.1'
         - 'aquaproj/aqua-installer@v4.2.1'
     '.github/workflows/workflow_call_list.yaml':
         - 'actions/checkout@v7.0.1'
-        - 'suzuki-shunsuke/tfaction@v2.4.0'
+        - 'suzuki-shunsuke/tfaction@v2.5.0'
     '.github/workflows/workflow_call_list_and_plan.yaml': []
     '.github/workflows/workflow_call_opa_fmt.yaml':
         - 'actions/checkout@v7.0.1'
@@ -59,7 +59,7 @@ workflows:
         - 'actions/checkout@v7.0.1'
         - 'actions/create-github-app-token@v3.5.0'
         - 'aquaproj/aqua-installer@v4.2.1'
-        - 'suzuki-shunsuke/tfaction@v2.4.0'
+        - 'suzuki-shunsuke/tfaction@v2.5.0'
     '.github/workflows/workflow_call_test.yaml': []
     '.github/workflows/workflow_call_update_aqua_checksums.yaml': []
 dependencies:
@@ -100,8 +100,8 @@ dependencies:
         repo_id: 415766952
         uses:
             - 'suzuki-shunsuke/github-action-format@v0.1.1'
-    'suzuki-shunsuke/tfaction@v2.4.0':
-        ref: 'v2.4.0'
-        commit: 'sha1-81c3735929f035f43afc9b8006183e9f5187aaad'
+    'suzuki-shunsuke/tfaction@v2.5.0':
+        ref: 'v2.5.0'
+        commit: 'sha1-a6196ea0add9fdc48bbebb5cb11537da5afcd94d'
         owner_id: 13323303
         repo_id: 448888766
